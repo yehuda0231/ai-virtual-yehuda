@@ -270,7 +270,8 @@ Ia membangun pondasi IT yang kuat sejak bangku sekolah menengah!`;
 
     case "experience":
       baseReply = `🛠️ **Jejak Pengalaman**
-      
+
+• **Magang 6 bulan di PT PLN (Persero) UID Suluttenggo**, membuat proyek sistem media monitoring AI dan inventaris aset multimedia (2026).
 • **Home Credit Indonesia** (2026): Data Scientist (Virtual Internship). Mengolah ±300.000 data nasabah dengan model Random Forest & Logistic Regression (ROC AUC > 0.7).
 • **Kominfo Manado** (2022): Magang IT Support Selama 3 Bulan Sebagai IT Staf dalam Pemeliharaan Sistem Dan Sebagai Tim Multimedia Di Pemerintah Kota Manado .
 • **AI Projects**: Mengembangkan Face Recognition, AI Assistant personal, Sistem Cerdas Berbasis AI untuk Monitoring dan Prediksi Gangguan Jaringan Internet di Daerah Sinyal Lemah.

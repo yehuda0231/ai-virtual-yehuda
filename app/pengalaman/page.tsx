@@ -7,6 +7,19 @@ export default function ExperiencePage() {
   const experiences = [
 
     {
+      role: "Divisi Komunikasi (Web & Multimedia — Magang)",
+      company: "PT PLN (Persero) UID Suluttenggo",
+      period: "Juni 2026 – Desember 2026",
+      location: "Manado, Indonesia",
+      desc: "Mengembangkan sistem media monitoring terintegrasi Chatbot AI (Hybrid RAG) dan notifikasi real-time untuk otomatisasi analisis berita.",
+      details: [
+        "Merancang sistem inventaris aset multimedia berbasis database guna mempercepat pelaporan aktivitas dan pelacakan peralatan divisi.",
+        "Memproduksi konten flyer dan video kelistrikan untuk Instagram resmi PLN UID Suluttenggo, dokumentasi fotografi, serta pengoperasian teknis sistem acara hybrid.",
+      ],
+      tech: ["Machine Learning", "Python", "Business Acumen", "Random Forest", "Big Data Analysis"]
+    },
+
+    {
       role: "Data Scientist (Project-Based Internship)",
       company: "Home Credit Indonesia x Rakamin Academy",
       period: "Januari 2026 – Februari 2026",
