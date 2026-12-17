@@ -73,7 +73,7 @@ export default function Hero() {
             </Link>
             
             <a
-              href="/YehudaYura-cv.pdf"
+              href="/YehudaYura-cv1.pdf"
               download
               className="px-8 py-4 rounded-xl border border-white/10 bg-white/5 text-white font-bold hover:bg-white/10 transition-all duration-300 flex items-center justify-center gap-3"
             >
